@@ -18,7 +18,7 @@ You can use the Arduino IDE to compile and upload the sketch, but I prefer the [
 git clone https://github.com/cimm/papercal.git --depth 1
 ```
 
-Make sure to update your WiFi and CalDAV creates in the `papercal/config.hpp` file. This lets PaperCal connect to your calendar and network.
+Make sure to update your WiFi and CalDAV credentials in the `papercal/config.hpp` file. This lets PaperCal connect to your calendar and network.
 
 We’ll use the arduino-cli tool to compile and upload the code. If you haven’t already, follow these steps to set up the ESP32 board and install the required libraries:
 
