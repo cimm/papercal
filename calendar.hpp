@@ -75,9 +75,7 @@ public:
     query_stream
       << "<C:calendar-query xmlns:D='DAV:' xmlns:C='urn:ietf:params:xml:ns:caldav'>"
       << "  <D:prop>"
-      << "    <C:calendar-data>"
-      << "      <C:expand start='" << utc_xml_formatted(start) << "' end='" << utc_xml_formatted(end_of_day) << "'/>"
-      << "    </C:calendar-data>"
+      << "    <C:calendar-data/>"
       << "  </D:prop>"
       << "  <C:filter>"
       << "    <C:comp-filter name='VCALENDAR'>"
@@ -92,6 +90,7 @@ public:
     HTTPClient http;
     http.begin(_calendar_url.c_str());
     http.setAuthorization(_user.c_str(), _password.c_str());
+    http.addHeader("Content-Type", "application/xml; charset=utf-8");
     int response_code = http.sendRequest("REPORT", query.c_str());
     std::vector<Event> events;
     if (response_code == HTTP_CODE_MULTI_STATUS) {

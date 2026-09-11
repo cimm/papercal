@@ -60,7 +60,7 @@ arduino-cli monitor -p /dev/ttyUSB0
 
 ## Known Issues
 
-- Only the Synology Calendar CalDAV implementation is tested. File a bug if your CalDAV server does not work.
+- Only the [Radicale](https://radicale.org/) CalDAV implementations is tested. File a bug if your CalDAV server does not work.
 - Only ASCII is supported. This limits the display of some characters. Full UTF-8 support would take up too much of the program storage space.
 
 ## Acknowledgement

@@ -96,8 +96,7 @@ void events_to_display(tm day_start) {
 
 void event_to_display(Event event, tm day_start) {
   std::string event_start = "";
-  if (!event.is_all_day() && event.starts_on(day_start)) {
-    char formatted_start[8];
+  if (!event.is_all_day()) {
     event_start = event.formatted_start("%H:%M");
   }
   std::string summary = event.summary();

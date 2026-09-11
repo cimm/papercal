@@ -7,7 +7,7 @@
 // CalDAV Calendar
 #define CALENDAR_USER "user"
 #define CALENDAR_PASSWORD "password"
-#define CALENDAR_URL "https://synology:5001/caldav/user/calid/" // Click chevron next to calendar name in webview → CALDav Account → Thunderbird
+#define CALENDAR_URL "https://example.com/user/calendar/"
 
 // Date & time
 #define TIME_ZONE "CET-1CEST,M3.5.0,M10.5.0/3"  // See https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv
